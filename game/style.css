@@ -1,0 +1,22 @@
+/* Harbor Lights Grand Prix — page shell. The game itself is drawn on canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0c1018; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #e8ecf2;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stage { text-align: center; padding: 12px; }
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  background: #4d8a3f;
+  cursor: pointer;
+}
+.hint { margin: 10px 0 0; font-size: 14px; color: #8a93a5; }
